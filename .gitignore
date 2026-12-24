@@ -1,0 +1,18 @@
+# Артефакты сборки
+build/
+build*/
+debug/
+release/
+*.user
+*.o
+*.obj
+moc_*
+qrc_*
+ui_*
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Локальный каталог данных (APP_DATA_DIR / fallback)
+data/
